@@ -6,19 +6,29 @@
   "bugs": {
     "url": "https://github.com/mkartsev/frontend-project-44/issues"
   },
+  "license": "ISC",
+  "author": "mkartsev0@gmail.com",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/mkartsev/frontend-project-44.git"
   },
-  "license": "ISC",
-  "author": "mkartsev0@gmail.com",
+  "bin": {
+    "brain-games": "bin/brain-games.js",
+    "brain-even": "bin/brain-even.js",
+    "brain-calc": "bin/brain-calc.js"
+  },
   "type": "module",
   "main": "index.js",
-  "bin": {
-    "brain-games": "bin/brain-games.js"
-  },
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "ci": "npm ci",
+    "brain-games": "node bin/brain-games.js",
+    "publish-dry-run": "npm publish --dry-run",
+    "lint": "npx oxlint && npx oxfmt --check",
+    "lint-fix": "npx oxfmt && npx oxlint --fix"
+  },
+  "dependencies": {
+    "readline-sync": "^1.4.10"
   },
   "devDependencies": {
     "oxfmt": "^0.84.0",

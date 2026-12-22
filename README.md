@@ -6,7 +6,6 @@
 
 Учебный проект Хекслета: https://ru.hexlet.io/programs/frontend
 
-
 ## Стек
 
 - JavaScript
@@ -23,6 +22,8 @@ cd frontend-project-44
 ## Использование
 
 <!-- Добавьте примеры запуска и запись asciinema — именно это смотрит работодатель -->
+
+[Запись терминала brain-even](https://asciinema.org/a/ndBhyh3tcnn8bizy)
 
 ---
 
