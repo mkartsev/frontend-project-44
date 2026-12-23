@@ -1,3 +1,5 @@
+import getRandomInteger from "../utils.js";
+
 const MIN_NUMBER = 1;
 const MAX_NUMBER = 25;
 const OPERATIONS = ["+", "-", "*"];
@@ -13,12 +15,10 @@ const calculate = (left, operator, right) => {
   }
 };
 
-const getRandomNumber = () => Math.floor(Math.random() * MAX_NUMBER) + MIN_NUMBER;
-
 const getRound = () => {
-  const left = getRandomNumber();
-  const right = getRandomNumber();
-  const operator = OPERATIONS[Math.floor(Math.random() * OPERATIONS.length)];
+  const left = getRandomInteger(MIN_NUMBER, MAX_NUMBER);
+  const right = getRandomInteger(MIN_NUMBER, MAX_NUMBER);
+  const operator = OPERATIONS[getRandomInteger(0, OPERATIONS.length - 1)];
   const question = `${left} ${operator} ${right}`;
 
   return [question, calculate(left, operator, right)];

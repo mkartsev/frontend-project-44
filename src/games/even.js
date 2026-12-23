@@ -1,10 +1,12 @@
+import getRandomInteger from "../utils.js";
+
 const MIN_NUMBER = 1;
 const MAX_NUMBER = 100;
 
 const isEven = (number) => number % 2 === 0;
 
 const getRound = () => {
-  const number = Math.floor(Math.random() * (MAX_NUMBER - MIN_NUMBER + 1)) + MIN_NUMBER;
+  const number = getRandomInteger(MIN_NUMBER, MAX_NUMBER);
   const answer = isEven(number) ? "yes" : "no";
 
   return [number, answer];

@@ -25,6 +25,10 @@ cd frontend-project-44
 
 [Запись терминала brain-even](https://asciinema.org/a/ndBhyh3tcnn8bizy)
 [Запись терминала brain-calc](https://asciinema.org/a/9Pi8yXtTGALotn82)
+[Запись терминала brain-gcd](https://asciinema.org/a/O4vlZAgsNZtv1YST)
+[Запись терминала brain-progression](https://asciinema.org/a/fYg5KUXItTxEaqg0)
+[Запись терминала brain-prime](https://asciinema.org/a/U2KZXdM2Px4n4Mek)
+
 ---
 
 <details>
