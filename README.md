@@ -24,7 +24,7 @@ cd frontend-project-44
 <!-- Добавьте примеры запуска и запись asciinema — именно это смотрит работодатель -->
 
 [Запись терминала brain-even](https://asciinema.org/a/ndBhyh3tcnn8bizy)
-
+[Запись терминала brain-calc](https://asciinema.org/a/9Pi8yXtTGALotn82)
 ---
 
 <details>
